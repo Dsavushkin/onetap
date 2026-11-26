@@ -9,6 +9,18 @@
 <p>Никаких. В приложении нет аккаунтов, аналитики, рекламы и сторонних SDK. Мы не получаем ваши данные, историю посещений, DNS-запросы, IP-адреса или содержимое трафика.</p>
 <h2>Что хранится на устройстве</h2>
 <p>Ссылки и настройки серверов, которые вы добавили, а также локальный журнал диагностики. Они хранятся только на вашем iPhone и удаляются вместе с приложением или кнопкой «Удалить все серверы».</p>
+<h2>Синхронизация через iCloud</h2>
+<p>Если включена настройка «Синхронизация через iCloud» (её можно выключить в настройках приложения), ссылки на ваши серверы и списки серверов сохраняются в хранилище ключ-значение вашего собственного iCloud, чтобы появиться на других ваших устройствах с тем же Apple ID. Эти данные хранит Apple в вашей учётной записи; мы к ним доступа не имеем.</p>
+<h2>Статистика</h2>
+<p>Статистика трафика по дням и по серверам считается и хранится только на устройстве и никуда не отправляется.</p>
+<h2>Сетевые проверки</h2>
+<p>Некоторые функции обращаются к общедоступным сервисам только когда вы ими пользуетесь, без передачи каких-либо ваших данных, кроме обычного сетевого запроса:</p>
+<ul>
+<li>«Почему не работает?» проверяет доступность <code>apple.com</code> и <code>ya.ru</code>, а качество туннеля — запросом к <code>gstatic.com</code>;</li>
+<li>«Тест скорости» скачивает и отправляет тестовые данные через <code>speed.cloudflare.com</code>;</li>
+<li>при включённой настройке «Российские сайты напрямую» приложение скачивает открытые списки адресов с <code>github.com</code>.</li>
+</ul>
+<p>Владельцы этих сервисов видят только сам запрос (как при открытии любого сайта) по своим правилам.</p>
 <h2>Серверы, которые вы добавляете</h2>
 <p>Приложение соединяется только с серверами из добавленных вами ссылок. Когда приложение загружает список серверов по ссылке <code>https://…</code>, оно, как и другие клиенты, может передать владельцу этой ссылки модель устройства, версию iOS и случайный идентификатор установки — чтобы провайдер мог учитывать устройства. Как этими данными распоряжается владелец сервера, определяет его собственная политика.</p>
 <h2>Передача третьим лицам</h2>
@@ -17,5 +29,5 @@
 <p><a href="https://github.com/Dsavushkin/onetap/issues">github.com/Dsavushkin/onetap/issues</a></p>
 <hr>
 <h1 lang="en">Privacy Policy (English)</h1>
-<p lang="en">OneTap Connect does not collect any data. There are no accounts, analytics, ads or third-party SDKs. Server links, settings and the local diagnostics log are stored only on your device. The app connects only to servers from links you add; when it loads a server list from an https link it may send the device model, iOS version and a random install ID to the owner of that link, as other clients do, so that the provider can count devices. We do not receive, share or sell any data. Contact: <a href="https://github.com/Dsavushkin/onetap/issues">github.com/Dsavushkin/onetap/issues</a>.</p>
+<p lang="en">OneTap Connect does not collect any data. There are no accounts, analytics, ads or third-party SDKs. Server links, settings and the local diagnostics log are stored only on your device. The app connects only to servers from links you add; when it loads a server list from an https link it may send the device model, iOS version and a random install ID to the owner of that link, as other clients do, so that the provider can count devices. If "Sync with iCloud" is on (it can be turned off in Settings), your server and server list links are stored in the key-value storage of your own iCloud account so they appear on your other devices; Apple stores them in your account and we have no access. Traffic statistics are computed and kept on the device only. Some features contact public services only when you use them: "Why isn't it working?" checks apple.com and ya.ru and tests the tunnel with gstatic.com; the speed test uses speed.cloudflare.com; the "local sites direct" option downloads public address lists from github.com. These services see only the network request itself. We do not receive, share or sell any data. Contact: <a href="https://github.com/Dsavushkin/onetap/issues">github.com/Dsavushkin/onetap/issues</a>.</p>
 </body></html>
